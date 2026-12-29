@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Izharul Ansari, AI engineer</title>
+  <title>Izharul Ansari — AI Engineer</title>
   <meta name="description" content="AI engineer in Pune. I turn transcripts, clinical messages and scanned documents into things people can use, with LLMs, RAG and Azure." />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#faf8f3" />
   <link rel="canonical" href="https://mdizharul.github.io/izharul-portfolio/" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/izharul-portfolio/favicon.svg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mdizharul.github.io/izharul-portfolio/" />
-  <meta property="og:title" content="Izharul Ansari, AI engineer" />
+  <meta property="og:title" content="Izharul Ansari — AI Engineer" />
   <meta property="og:description" content="I turn messy inputs into things people can use. NEXA, healthcare AI, RAG and document AI." />
   <meta property="og:image" content="https://mdizharul.github.io/izharul-portfolio/og.png" />
   <meta property="og:image:width" content="1200" />
@@ -21,27 +21,43 @@
 <body>
   <a class="skip" href="#work">Skip to projects</a>
 
-  <header class="top wrap">
-    <a class="name" href="#top">Izharul Ansari</a>
-    <nav aria-label="Sections">
-      <a href="#work">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="top-bar">
+    <div class="top wrap">
+      <a class="name" href="#top">Izharul Ansari</a>
+      <nav aria-label="Sections">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main id="top">
     <section class="hero wrap">
+      <p class="eyebrow">AI Engineer · Pune, India · 3.6+ Years Experience</p>
       <h1>I turn messy inputs into things people can use.</h1>
-      <p class="lede">I’m an AI engineer in Pune. I’ve spent 3.6 years on healthcare data and generative AI: clinical messages, claim documents, interview transcripts. Now I’m helping build NEXA, which turns documents and interviews into process maps.</p>
-      <p class="cv"><a class="btn" href="/izharul-portfolio/Izharul_Ansari_Resume.pdf" target="_blank" rel="noopener">View resume</a><a class="btn alt" href="/izharul-portfolio/Izharul_Ansari_Resume.pdf" download="Izharul_Ansari_Resume.pdf">Download PDF</a></p>
+      <p class="lede">I’ve spent 3.6+ years building healthcare data pipelines and generative AI systems—turning clinical messages, claim documents, and interview transcripts into reliable products. Currently helping build <strong>NEXA</strong> at Prutech Solutions.</p>
+      <div class="cv">
+        <a class="btn" href="/izharul-portfolio/Izharul_Ansari_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+        <a class="btn alt" href="/izharul-portfolio/Izharul_Ansari_Resume.pdf" download="Izharul_Ansari_Resume.pdf">Download PDF</a>
+      </div>
+
+      <dl class="metrics" aria-label="Key career highlights">
+        <div><dt>Experience</dt><dd>3.6+ yrs</dd></div>
+        <div><dt>Data processed</dt><dd>100M+ records</dd></div>
+        <div><dt>Debug time cut</dt><dd>60% faster</dd></div>
+        <div><dt>Certified</dt><dd>AZ-900 · AI-900</dd></div>
+      </dl>
 
       <div class="demo" id="demo">
-        <div class="picker" role="group" aria-label="Choose a sample input">
-          <button type="button" data-show="transcript" aria-pressed="true">Interview</button>
-          <button type="button" data-show="hl7" aria-pressed="false">Lab message</button>
-          <button type="button" data-show="dua" aria-pressed="false">Arabic text</button>
-          <button type="button" data-show="slack" aria-pressed="false">Slack</button>
+        <div class="demo-head">
+          <span class="demo-label">Interactive Demo · Input → Output</span>
+          <div class="picker" role="group" aria-label="Choose a sample input">
+            <button type="button" data-show="transcript" aria-pressed="true">Interview</button>
+            <button type="button" data-show="hl7" aria-pressed="false">Lab message</button>
+            <button type="button" data-show="dua" aria-pressed="false">Arabic text</button>
+            <button type="button" data-show="slack" aria-pressed="false">Slack</button>
+          </div>
         </div>
 
         <div class="pair" data-sample="transcript">
@@ -106,119 +122,151 @@
             </ul>
           </figure>
         </div>
-        <p class="hint">Pick any line on the yellow slip to see where it came from. Names and records are made up.</p>
+        <p class="hint">Hover or tap any line on the yellow slip to highlight where it came from.</p>
       </div>
     </section>
 
     <section class="wrap" id="work">
-      <h2>Projects</h2>
+      <div class="section-head">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects</h2>
+      </div>
 
-      <article class="nexa">
+      <article class="nexa card-box">
         <div class="nexa-text">
-          <h3>NEXA</h3>
+          <div>
+            <span class="tag">Enterprise GenAI · Prutech Solutions</span>
+            <h3>NEXA</h3>
+          </div>
           <p>Most companies can’t say exactly how their own processes run. NEXA reads the documents, transcripts and expert interviews they already have, and drafts a map of how the work happens today and how it could run better. People check and approve every map.</p>
-          <p>I work across the whole thing: the AI pipeline, the serverless backend, the data layer and the web app.</p>
+          <p>I work across the whole system: the AI extraction pipeline, serverless backend, data layer, and web app.</p>
         </div>
         <ol class="flow" aria-label="How NEXA works">
           <li class="f-in"><b>Collect</b><span>Documents, transcripts, interviews</span></li>
-          <li><b>Read</b><span>Azure Document Intelligence and Speech</span></li>
-          <li><b>Extract</b><span>GPT and Claude models on Azure AI Foundry</span></li>
-          <li><b>Review</b><span>People approve, through Power Automate</span></li>
-          <li class="f-out"><b>Map</b><span>As-Is and To-Be process maps</span></li>
+          <li><b>Read</b><span>Azure Document Intelligence &amp; Speech</span></li>
+          <li><b>Extract</b><span>GPT &amp; Claude on Azure AI Foundry</span></li>
+          <li><b>Review</b><span>Human approval via Power Automate</span></li>
+          <li class="f-out"><b>Map</b><span>As-Is &amp; To-Be process maps</span></li>
         </ol>
-        <p class="stack">Azure AI Foundry, Azure Functions, Python, Power Pages, Dataverse. Client work at Prutech Solutions, so there’s no public demo.</p>
-      </article>
-
-      <article class="dua">
-        <img src="/daily-dua.webp" width="485" height="900" alt="Daily Dua home screen: today’s dua in Arabic with its Roman Hindi meaning, mood filters, and a list of duas to learn." loading="lazy" />
-        <div>
-          <h3>Daily Dua<small>Personal project</small></h3>
-          <p>Reads Arabic text from a screenshot and returns the pronunciation and meaning. Quran verses are checked against a trusted source, so AI mistakes get caught.</p>
-          <p>I designed, built and launched it on my own. It installs like a phone app, keeps your data on your own device, and helps you memorise what you save.</p>
-          <p class="stack">React 19, Gemini, serverless functions, PWA</p>
-          <p class="links"><a href="https://daily-dua-kappa.vercel.app">Open Daily Dua</a><a href="https://github.com/mdizharul/Daily-dua">View the code</a></p>
+        <div class="tags">
+          <span>Azure AI Foundry</span><span>Azure Functions</span><span>Python</span><span>Power Pages</span><span>Dataverse</span>
         </div>
       </article>
 
-      <div class="rows">
-        <article>
+      <article class="dua card-box">
+        <div class="phone-frame">
+          <img src="/izharul-portfolio/daily-dua.webp" width="485" height="900" alt="Daily Dua home screen: today’s dua in Arabic with its Roman Hindi meaning, mood filters, and a list of duas to learn." loading="lazy" />
+        </div>
+        <div>
+          <span class="tag">Personal Project · Live PWA</span>
+          <h3>Daily Dua</h3>
+          <p>Reads Arabic text from a screenshot and returns the pronunciation and meaning. Quran verses are verified against a trusted source, so AI hallucinations get caught automatically.</p>
+          <p>I designed, built and launched it end-to-end. It installs like a native mobile app, keeps your data on-device, and helps you memorise what you save.</p>
+          <div class="tags">
+            <span>React 19</span><span>Google Gemini</span><span>Serverless Functions</span><span>PWA</span>
+          </div>
+          <div class="links">
+            <a class="btn small" href="https://daily-dua-kappa.vercel.app" target="_blank" rel="noopener">Open Daily Dua ↗</a>
+            <a class="btn alt small" href="https://github.com/mdizharul/Daily-dua" target="_blank" rel="noopener">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="card-top">
+            <span class="metric-pill">40% faster lookup · +25% relevance</span>
+            <span class="org">Genzeon</span>
+          </div>
           <h3>Clinical record chat</h3>
-          <div class="body">
-            <p>Ask a question in plain language and get the answer out of long clinical documents (C-CDA) and PDFs. It cut manual lookup by 40%, and prompt work made answers 25% more relevant.</p>
-            <p class="stack">RAG, Milvus, prompt engineering, RAGAS. Built at Genzeon.</p>
-          </div>
+          <p>Ask a question in plain language and get grounded answers out of long clinical documents (C-CDA) and PDFs, cutting manual chart lookup.</p>
+          <div class="tags"><span>RAG</span><span>Milvus</span><span>Prompt Engineering</span><span>RAGAS</span></div>
         </article>
-        <article>
+
+        <article class="project-card">
+          <div class="card-top">
+            <span class="metric-pill">80% higher accuracy · 75% lower OCR cost</span>
+            <span class="org">Genzeon</span>
+          </div>
           <h3>Claims document reader</h3>
-          <div class="body">
-            <p>Finds checkboxes and signatures, classifies the document and pulls out the key fields. Custom YOLO models improved extraction accuracy by 80%, and a new OCR mix cut OCR costs by 75%.</p>
-            <p class="stack">YOLO, DocTR, Azure Form Recognizer, small language models, FastAPI. Built at Genzeon.</p>
-          </div>
+          <p>Detects checkboxes and signatures, classifies documents, and extracts key fields using custom YOLO models and a hybrid OCR pipeline.</p>
+          <div class="tags"><span>YOLO</span><span>DocTR</span><span>Azure Form Recognizer</span><span>FastAPI</span></div>
         </article>
-        <article>
+
+        <article class="project-card">
+          <div class="card-top">
+            <span class="metric-pill">+40% retrieval precision</span>
+            <span class="org">Healthcare AI</span>
+          </div>
           <h3>Healthcare language model</h3>
-          <div class="body">
-            <p>A small language model service for specialties such as cardiology and neurology. It brings documents and web pages into one conversation, and improved retrieval precision by 40%.</p>
-            <p class="stack">Small language models, retrieval, Python</p>
-          </div>
+          <p>A small language model service tailored for cardiology and neurology that combines clinical documents and web sources in one conversation.</p>
+          <div class="tags"><span>SLMs</span><span>Retrieval</span><span>Python</span></div>
         </article>
-        <article>
+
+        <article class="project-card">
+          <div class="card-top">
+            <span class="metric-pill">RAG · Vector Search</span>
+            <a class="card-link" href="https://ai-news-chatbot-frontend.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+          </div>
           <h3>News chatbot</h3>
-          <div class="body">
-            <p>Collects news articles, finds the ones closest to your question, and answers from them with links to the sources.</p>
-            <p class="stack">Node.js, Gemini, Jina embeddings, Qdrant, Redis, React</p>
-            <p class="links"><a href="https://github.com/mdizharul/ai-news-chatbot-backend">View the code</a></p>
-          </div>
+          <p>Scrapes news articles, embeds them into a vector database, retrieves the closest matches, and answers with clickable source citations.</p>
+          <div class="tags"><span>Node.js</span><span>Gemini</span><span>Jina</span><span>Qdrant</span><span>Redis</span><span>React</span></div>
+          <p class="card-footer-link"><a href="https://github.com/mdizharul/ai-news-chatbot-backend" target="_blank" rel="noopener">View code →</a></p>
         </article>
-        <article>
-          <h3>Slack to Snowflake</h3>
-          <div class="body">
-            <p>Add a database user or reset a password from Slack, without anyone touching the database. Every request is signed, checked for replays and limited to approved people.</p>
-            <p class="stack">Python, FastAPI, Snowflake, Slack API</p>
-            <p class="links"><a href="https://github.com/mdizharul/metron-slack-snowflake">View the code</a></p>
+
+        <article class="project-card">
+          <div class="card-top">
+            <span class="metric-pill">HMAC-SHA256 · Async</span>
+            <span class="org">Ops Automation</span>
           </div>
+          <h3>Slack to Snowflake</h3>
+          <p>Onboard Snowflake users or reset passwords directly from Slack slash commands with request signing, replay checks, and user allow-lists.</p>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>Snowflake</span><span>Slack API</span></div>
+          <p class="card-footer-link"><a href="https://github.com/mdizharul/metron-slack-snowflake" target="_blank" rel="noopener">View code →</a></p>
         </article>
       </div>
     </section>
 
     <section class="wrap" id="experience">
-      <h2>Experience</h2>
+      <div class="section-head">
+        <p class="eyebrow">Background</p>
+        <h2>Experience</h2>
+      </div>
       <div class="rows">
         <article>
-          <h3>Prutech Solutions<small>AI Consultant<br>May 2026 to now</small></h3>
+          <h3>Prutech Solutions<small>AI Consultant<br>May 2026 – Present</small></h3>
           <div class="body">
-            <p>Helping build NEXA, from document and speech ingestion to the approval workflow and web app.</p>
+            <p>Helping build <strong>NEXA</strong>, an enterprise GenAI process-intelligence platform on Azure AI Foundry—owning document/speech ingestion, extraction pipelines, approval workflows, and the web app.</p>
           </div>
         </article>
         <article>
-          <h3>Genzeon<small>AI ML Engineer, GenAI<br>May 2023 to May 2026</small></h3>
+          <h3>Genzeon<small>AI ML Engineer, GenAI<br>May 2023 – May 2026</small></h3>
           <div class="body">
             <ul>
-              <li>Ran summarisation and classification services handling 10,000+ requests a month.</li>
-              <li>Ran Airflow pipelines that cleaned and prepared 100M+ records.</li>
-              <li>Built central logging for the claim lifecycle with Kafka and Elasticsearch, which cut debugging time by 60%.</li>
-              <li>Added Prometheus monitoring to models in production, and reduced inference latency by 40%.</li>
-              <li>Runner-up in the annual company hackathon, July 2024.</li>
-              <li>Team recognition for onboarding a client and building a product from scratch, November 2024.</li>
+              <li>Operated summarisation and classification services handling <strong>10,000+ requests/month</strong>.</li>
+              <li>Built and ran Airflow pipelines cleaning and preparing <strong>100M+ records</strong>.</li>
+              <li>Built central logging for the claim lifecycle with Kafka and Elasticsearch, cutting debugging time by <strong>60%</strong>.</li>
+              <li>Added Prometheus monitoring to production models and reduced inference latency by <strong>40%</strong>.</li>
+              <li>Runner-up in the annual company hackathon (July 2024) and team recognition for building a client product from scratch (Nov 2024).</li>
             </ul>
           </div>
         </article>
         <article>
-          <h3>Education</h3>
+          <h3>Education &amp; Certs</h3>
           <div class="body">
-            <p>Post Graduate Diploma in Advanced Computing (Computer Science), C-DAC (Sunbeam, Pune), 2023.</p>
-            <p>B.Tech in Electrical Engineering, IEC College of Engineering &amp; Technology, Greater Noida, 2017.</p>
-            <p>Microsoft certified: Azure Fundamentals (AZ-900) and Azure AI Fundamentals (AI-900).</p>
+            <p><strong>PG Diploma in Advanced Computing</strong> — C-DAC (Sunbeam, Pune), 2023 · All India Rank 48.</p>
+            <p><strong>B.Tech in Electrical Engineering</strong> — IEC College of Engineering &amp; Technology, 2017.</p>
+            <p><strong>Microsoft Certified:</strong> Azure Fundamentals (AZ-900) &amp; Azure AI Fundamentals (AI-900).</p>
           </div>
         </article>
         <article>
           <h3>Tools I use</h3>
           <div class="body">
-            <dl>
-              <div><dt>AI</dt><dd>Azure AI Foundry, RAG, LangChain, LangGraph, Milvus, PyTorch, TensorFlow, LoRA, QLoRA, llama.cpp, RAGAS, LangSmith</dd></div>
-              <div><dt>Backend</dt><dd>Python, FastAPI, Azure Functions, SQL, PostgreSQL, Redis, Kafka, Airflow, Elasticsearch, Prometheus, Linux</dd></div>
-              <div><dt>Frontend</dt><dd>React, JavaScript, Power Pages</dd></div>
-              <div><dt>Healthcare</dt><dd>HL7, FHIR, C-CDA, Mirth Connect, IHE profiles</dd></div>
+            <dl class="tools-dl">
+              <div><dt>AI &amp; LLMs</dt><dd>Azure AI Foundry, RAG, LangChain, LangGraph, Milvus, Qdrant, PyTorch, TensorFlow, LoRA/QLoRA, llama.cpp, RAGAS, LangSmith</dd></div>
+              <div><dt>Backend</dt><dd>Python, FastAPI, Node.js, Azure Functions, PostgreSQL, Redis, Kafka, Airflow, Elasticsearch, Prometheus, Linux</dd></div>
+              <div><dt>Frontend</dt><dd>React, Vite, JavaScript, Tailwind CSS, Power Pages</dd></div>
+              <div><dt>Healthcare</dt><dd>HL7 v2, FHIR, C-CDA, Mirth Connect, IHE profiles, HIPAA</dd></div>
             </dl>
           </div>
         </article>
@@ -227,9 +275,17 @@
   </main>
 
   <footer id="contact">
-    <div class="wrap">
-      <h2>Have something messy? Send it over.</h2>
-      <p class="contact"><a href="mailto:izharkhan2179@gmail.com">izharkhan2179@gmail.com</a><a href="https://www.linkedin.com/in/izharul-ansari">LinkedIn</a><a href="https://github.com/mdizharul">GitHub</a><a href="/izharul-portfolio/Izharul_Ansari_Resume.pdf" target="_blank" rel="noopener">Resume</a></p>
+    <div class="wrap footer-inner">
+      <div>
+        <p class="eyebrow light">Get in touch</p>
+        <h2>Have something messy? Send it over.</h2>
+      </div>
+      <p class="contact">
+        <a href="mailto:izharkhan2179@gmail.com">izharkhan2179@gmail.com</a>
+        <a href="https://www.linkedin.com/in/izharul-ansari" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/mdizharul" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="/izharul-portfolio/Izharul_Ansari_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+      </p>
     </div>
   </footer>
   <script type="module" src="/src/main.js"></script>
